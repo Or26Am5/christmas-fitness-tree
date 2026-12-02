@@ -1,4 +1,3 @@
-
 const CACHE = 'fitness-tree-v3';
 
 const ASSETS = [
